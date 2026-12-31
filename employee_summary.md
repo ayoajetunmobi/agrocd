@@ -1,17 +1,18 @@
-# Dataset Overview Summary
+# Employee Dataset Overview
+The dataset contains a total of **500** employees.
 
-**Total Records:** 500
+## Key Statistics
+- **Average Age:** 49.82
+- **Average Salary:** $103,168.98
 
 ## Department Breakdown
+| Department | Employee Count | Average Salary |
+| :--- | :---: | :---: |
+| SUPPORT | 185 | $103,345.34 |
+| IT | 165 | $103,240.16 |
+| HR | 150 | $102,873.15 |
 
-| Department | Employee Count | Average Salary | Average Age |
-| :--- | :---: | :---: | :---: |
-| SUPPORT | 185 | 103345.34 | 50.0 |
-| IT | 165 | 103240.16 | 49.6 |
-| HR | 150 | 102873.15 | 49.9 |
-
-## Gender Breakdown
-
+## Gender Distribution
 | Gender | Count |
 | :--- | :---: |
 | Female | 267 |
