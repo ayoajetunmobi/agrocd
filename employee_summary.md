@@ -1,20 +1,17 @@
-# Imaginary Employees Summary
+# Dataset Overview Summary
 
-The dataset contains a total of **500** records.
-
-## Key Statistics
-- **Average Age**: 49.82
-- **Average Salary**: 103168.98
-- **Average Tax**: 18509.55
+**Total Records:** 500
 
 ## Department Breakdown
-| Department | Employee Count | Average Salary |
-| :--- | :---: | :---: |
-| SUPPORT | 185 | 103345.34 |
-| IT | 165 | 103240.16 |
-| HR | 150 | 102873.15 |
+
+| Department | Employee Count | Average Salary | Average Age |
+| :--- | :---: | :---: | :---: |
+| SUPPORT | 185 | 103345.34 | 50.0 |
+| IT | 165 | 103240.16 | 49.6 |
+| HR | 150 | 102873.15 | 49.9 |
 
 ## Gender Breakdown
+
 | Gender | Count |
 | :--- | :---: |
 | Female | 267 |
